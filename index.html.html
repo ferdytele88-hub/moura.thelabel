@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MOURA STORE.id</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link rel="icon" href="logo1.jpeg">
+
+<style>
+
+/* ===== BRAND COLOR ===== */
+:root{
+  --maroon:#750320f6;
+  --brown:#7c0309;
+}
+
+/* ===== BODY ===== */
+body{
+  margin:0;
+  font-family:Poppins,Arial,sans-serif;
+  display:flex;
+  justify-content:center;
+  position:relative;
+  overflow-x:hidden;
+}
+
+/* BACKGROUND */
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  background:
+  linear-gradient(
+    rgb(146, 2, 38),
+    #4c0513fa
+  ),
+  url("bg6.PNG");
+  background-size:cover;
+  background-position:center;
+  filter:blur(6px);
+  transform:scale(1.1);
+  z-index:-1;
+}
+
+/* ===== CONTAINER ===== */
+.container{
+  max-width:420px;
+  width:100%;
+  padding:25px;
+  text-align:center;
+}
+
+/* ===== LOGO (UPDATED ✅) ===== */
+.logo{
+  width:200px;
+  height:200px;
+  margin:35px auto;
+  border-radius:50%;
+  overflow:hidden;
+  background:white;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  box-shadow:0 15px 40px rgba(0,0,0,.4);
+
+  animation:float 4s ease-in-out infinite;
+}
+
+.logo img{
+  width:105%;
+  height:auto;
+  object-fit:contain;
+}
+
+/* FLOAT EFFECT */
+@keyframes float{
+  0%,100%{transform:translateY(0);}
+  50%{transform:translateY(-10px);}
+}
+
+/* ===== TEXT ===== */
+h1{
+  color:white;
+  letter-spacing:2px;
+}
+
+p{
+  color:#f1e4d8;
+  font-size:14px;
+}
+
+/* ===== CARD ===== */
+.card{
+  background:rgba(255,255,255,0.15);
+  backdrop-filter:blur(14px);
+  border:1px solid rgba(255,255,255,0.25);
+
+  padding:18px;
+  border-radius:25px;
+  margin:15px 0;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  text-decoration:none;
+  color:white;
+
+  box-shadow:0 10px 30px rgba(0,0,0,.35);
+  transition:.4s;
+
+  opacity:0;
+  transform:translateY(30px);
+  animation:fadeUp .8s forwards;
+}
+
+.card:nth-of-type(1){animation-delay:.2s;}
+.card:nth-of-type(2){animation-delay:.4s;}
+.card:nth-of-type(3){animation-delay:.6s;}
+.card:nth-of-type(4){animation-delay:.8s;}
+.card:nth-of-type(5){animation-delay:1s;}
+.card:nth-of-type(6){animation-delay:1.2s;}
+
+.card:hover{
+  transform:translateY(-7px) scale(1.04);
+  background:linear-gradient(135deg,var(--maroon),var(--brown));
+  box-shadow:0 25px 55px rgb(144, 0, 36);
+}
+
+.card:active{
+  transform:scale(.96);
+}
+
+.left{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.left i{
+  color:#ffd7c2;
+  font-size:20px;
+}
+
+/* ===== ANIMATION ===== */
+@keyframes fadeUp{
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- LOGO -->
+<div class="logo">
+<img src="bg6.PNG" alt="Logo Moura">
+</div>
+
+<h1>MOURA STORE.id</h1>
+<p>
+Fashion Muslimah • Hijab Premium <br>
+Trusted Store ✨
+</p>
+
+<!-- WHATSAPP KRITIK -->
+<a href="https://wa.me/6287814796754" target="_blank" class="card">
+<div class="left"><i class="fas fa-comment"></i> Kritik & Saran</div>
+<div>⋮</div>
+</a>
+
+<!-- LOKASI -->
+<a href="https://maps.google.com" target="_blank" class="card">
+<div class="left"><i class="fas fa-map-marker-alt"></i> Lokasi Toko</div>
+<div>⋮</div>
+</a>
+
+<!-- INSTAGRAM -->
+<a href="https://instagram.com/mhahdnnn__" target="_blank" class="card">
+<div class="left"><i class="fab fa-instagram"></i> Instagram moura.id</div>
+<div>⋮</div>
+</a>
+
+<!-- TIKTOK -->
+<a href="https://tiktok.com/@sthijab.id" target="_blank" class="card">
+<div class="left"><i class="fab fa-tiktok"></i> TikTok moura.id</div>
+<div>⋮</div>
+</a>
+
+<!-- WHATSAPP ORDER -->
+<a href="https://wa.me/6287814796754" target="_blank" class="card">
+<div class="left"><i class="fab fa-whatsapp"></i> Chat Admin WhatsApp</div>
+<div>⋮</div>
+</a>
+
+<!-- SHOPEE -->
+<a href="https://shopee.co.id" target="_blank" class="card">
+<div class="left"><i class="fas fa-shopping-bag"></i> Shopee Official</div>
+<div>⋮</div>
+</a>
+
+<p style="color:#fff;margin-top:30px;font-size:12px;">
+© 2026 MOURA STORE.id • All Rights Reserved
+</p>
+
+</div>
+
+</body>
+</html>
